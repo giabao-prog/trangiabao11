@@ -1,0 +1,1 @@
+{"name":"tran-gia-bao-bt04","version":"1.0.0","private":true,"scripts":{"start":"node bai04.js"},"dependencies":{"mongodb":"^6.0.0"}}
