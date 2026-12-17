@@ -1,0 +1,19 @@
+Trần Gia Bảo | Bài 04 - Bt03 | http://localhost:3000
+{"id":1,"time":"2026-12-17T08:45:23.894Z","method":"GET","path":"/","status":200}
+{"id":2,"time":"2026-12-17T08:45:23.922Z","method":"GET","path":"/style.css","status":200}
+{"id":3,"time":"2026-12-17T08:45:24.193Z","method":"GET","path":"/news","status":200}
+{"id":4,"time":"2026-12-17T08:45:24.200Z","method":"GET","path":"/style.css","status":200}
+{"id":5,"time":"2026-12-17T08:45:24.336Z","method":"GET","path":"/admin","status":403}
+{"id":6,"time":"2026-12-17T08:45:24.349Z","method":"GET","path":"/style.css","status":200}
+{"id":7,"time":"2026-12-17T08:45:24.455Z","method":"GET","path":"/admin","status":200}
+{"id":8,"time":"2026-12-17T08:45:24.460Z","method":"GET","path":"/style.css","status":200}
+{"id":9,"time":"2026-12-17T08:45:24.557Z","method":"GET","path":"/khong-ton-tai","status":404}
+{"id":10,"time":"2026-12-17T08:45:24.564Z","method":"GET","path":"/style.css","status":200}
+{"id":11,"time":"2026-12-17T08:45:24.649Z","method":"GET","path":"/stats","status":200}
+{"id":12,"time":"2026-12-17T08:45:24.655Z","method":"GET","path":"/style.css","status":200}
+{"id":13,"time":"2026-12-17T08:45:24.832Z","method":"GET","path":"/admin","status":403}
+{"id":14,"time":"2026-12-17T08:45:24.839Z","method":"GET","path":"/style.css","status":200}
+{"id":15,"time":"2026-12-17T08:45:24.937Z","method":"GET","path":"/admin","status":200}
+{"id":16,"time":"2026-12-17T08:45:24.943Z","method":"GET","path":"/style.css","status":200}
+{"id":17,"time":"2026-12-17T08:45:24.957Z","method":"GET","path":"/stats","status":200}
+{"id":18,"time":"2026-12-17T08:45:24.964Z","method":"GET","path":"/style.css","status":200}
