@@ -1,0 +1,9 @@
+{
+  "name": "tran-gia-bao-express-bt01",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bai04 Bt01 - Website ca nhan Tran Gia Bao",
+  "scripts": {"start":"node app.js"},
+  "engines": {"node": ">=18"},
+  "dependencies": {"express":"^5.1.0"}
+}
