@@ -1,0 +1,37 @@
+
+> giabao-bai04-bt04@1.0.0 test
+> node --test test.js
+
+▶ Biểu mẫu và middleware qua HTTP
+  ✔ Mở trang chủ (275.2725ms)
+  ✔ 8 / 7 / 9 → 8,20 Giỏi (74.361257ms)
+  ✔ 8 / 8 / 8 → 8,00 Giỏi (36.370756ms)
+  ✔ 6,5 / 6.5 / 6,5 → 6,50 Khá (29.166545ms)
+  ✔ 5 / 5 / 5 → 5,00 Trung bình (29.407799ms)
+  ✔ 4.99 / 4.99 / 4.99 → 4,99 Yếu (33.101593ms)
+  ✔ 0 / 0 / 0 → 0,00 Yếu (31.374617ms)
+  ✔ 10 / 10 / 10 → 10,00 Giỏi (29.795984ms)
+  ✔ 7.99 / 8 / 8 → 7,998 Khá (44.43085ms)
+  ✔ 10 / 0 / 0 → 2,00 Yếu (13.799124ms)
+  ✔ 0 / 10 / 0 → 3,00 Yếu (15.725932ms)
+  ✔ 0 / 0 / 10 → 5,00 Trung bình (18.063469ms)
+  ✔ Từ chối {"hoten":" "} (13.543208ms)
+  ✔ Từ chối {"hoten":"123"} (15.190354ms)
+  ✔ Từ chối {"hoten":"<b>Bảo</b>"} (13.483372ms)
+  ✔ Từ chối {"tx":""} (13.341113ms)
+  ✔ Từ chối {"gk":"abc"} (12.125263ms)
+  ✔ Từ chối {"ck":"-1"} (17.863473ms)
+  ✔ Từ chối {"tx":"10.01"} (14.866154ms)
+  ✔ Từ chối {"gk":"8,777"} (12.980244ms)
+  ✔ Từ chối {"ck":"1e1"} (15.522875ms)
+  ✔ Dữ liệu quá lớn (7.360928ms)
+  ✔ Đường dẫn sai (5.598478ms)
+✔ Biểu mẫu và middleware qua HTTP (788.507925ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1015.257721

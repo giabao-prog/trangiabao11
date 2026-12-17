@@ -1,0 +1,8 @@
+      if result
+        .parts
+          h3 Điểm thành phần
+          each part in result.parts
+            .part
+              span= part.label
+              span #{part.input} × #{part.weight}%
+              b= part.contribution

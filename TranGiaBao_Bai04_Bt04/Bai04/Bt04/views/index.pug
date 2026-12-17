@@ -1,0 +1,50 @@
+extends layout
+block content
+  h1 Tính điểm trung bình
+  .columns
+    form(action="/tinh-diem" method="post" novalidate)
+      .line
+        h2 Nhập điểm
+        button.sample(type="button" id="sample") Điền mẫu
+      if Object.keys(errors).length
+        p.alert(role="alert") Kiểm tra lại các ô được đánh dấu bên dưới.
+      .field
+        label(for="hoten") Họ và tên
+        input#hoten(type="text" name="hoten" maxlength="100" autocomplete="name" placeholder="Nhập họ tên sinh viên" value=values.hoten required aria-invalid=errors.hoten?'true':'false' aria-describedby=errors.hoten?'errname':undefined)
+        if errors.hoten
+          small#errname.error= errors.hoten
+      .scores
+        each f in fields
+          .field
+            label(for=f.id)
+              span= f.label
+              em= f.weight + '%'
+            input(id=f.id name=f.id type="text" inputmode="decimal" maxlength="6" placeholder="0 – 10" value=values[f.id] required aria-invalid=errors[f.id]?'true':'false' aria-describedby=errors[f.id]?'err'+f.id:undefined)
+            if errors[f.id]
+              small.error(id='err'+f.id)= errors[f.id]
+      p.help Điểm từ 0 đến 10, tối đa 2 chữ số thập phân.
+      .buttons
+        button.primary(type="submit") Tính kết quả
+        a.secondary(href="/") Nhập lại
+    section.result(aria-label="Kết quả" id="result")
+      h2 Kết quả học tập
+      if result
+        p.name= result.name
+      else
+        p.name= Object.keys(errors).length ? 'Chưa thể tính điểm' : 'Chưa có điểm'
+      .ring(style='--p:' + (result ? result.percent : 0) + '%')
+        .inside
+          strong#average(class=result && result.average.length>5?'long':'')= result ? result.average : '–'
+          span thang điểm 10
+      if result
+        b.rank#rank= result.rank
+      else
+        p.wait= Object.keys(errors).length ? 'Sửa thông tin và tính lại.' : 'Nhập điểm để xem xếp loại.'
+  section.guide
+    h2 Thang xếp loại
+    .scale
+      each item in [['Giỏi','Từ 8'],['Khá','Từ 6,5 đến dưới 8'],['Trung bình','Từ 5 đến dưới 6,5'],['Yếu','Dưới 5']]
+        .range
+          b= item[0]
+          span= item[1]
+  script(src="/form.js" defer)
