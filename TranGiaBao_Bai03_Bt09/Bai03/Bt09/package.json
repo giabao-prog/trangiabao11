@@ -1,0 +1,1 @@
+{"name":"bai03-bt09","version":"1.0.0","private":true,"scripts":{"start":"node bai09.js"},"dependencies":{"mongodb":"^6.21.0"}}
