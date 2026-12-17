@@ -1,0 +1,16 @@
+{
+  "name": "giabao-bai04-bt02",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "^5.3.1",
+    "express": "^5.1.0"
+  }
+}
